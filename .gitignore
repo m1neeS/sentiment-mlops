@@ -5,6 +5,7 @@ data/raw/
 data/processed/
 models/*.pkl
 models/metadata.json
+!models/.gitkeep
 mlflow.db
 mlruns/
 .DS_Store
