@@ -177,7 +177,7 @@ def train_pipeline(config_path="config/config.yaml"):
     }
     with open("models/metadata.json", "w") as f:
         json.dump(metadata, f, indent=2)
-    print(f"Metadata tersimpan di: models/metadata.json")
+    print("Metadata tersimpan di: models/metadata.json")
 
 
 # --- Jalankan! ---
